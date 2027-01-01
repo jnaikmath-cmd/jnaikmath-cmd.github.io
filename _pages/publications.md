@@ -1,61 +1,55 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
-description: Research initiatives, pre-prints, and works in progress.
+title: Research
+description: Stochastic partial differential equations, solution regularity and numerical approximation.
 nav: true
 nav_order: 2
 ---
 
-<div class="publications">
+My research connects the analysis of **stochastic partial differential equations (SPDEs)** with the numerical methods used to approximate their solutions. I focus on semilinear equations with rough initial data and additive or multiplicative noise.
 
-  <div class="alert alert-light border shadow-sm" role="alert" style="border-radius: 10px; background-color: #fafafa; border-left: 5px solid #007bff !important;">
-    <strong>Current Status:</strong> I am currently submitting manuscripts and conducting doctoral research at <strong>IIT Goa</strong>. My work addresses both the theoretical and computational challenges associated with Stochastic Partial Differential Equations (SPDEs).
-  </div>
+## Research directions
 
-  <h2 class="mt-4" style="font-weight: 600; border-bottom: 1px solid #eee; padding-bottom: 10px;">Primary Research Directions</h2>
-  <p class="mt-3">
-    My doctoral research investigates advanced mathematical concepts within the realm of parabolic SPDEs. Key areas of investigation include:
-  </p>
-  
-  <ul class="list-group list-group-flush mb-4">
-    <li class="list-group-item bg-transparent">
-      <strong>Theoretical SPDEs:</strong> Investigating the well-posedness and pathwise regularity for multidimensional semilinear SPDEs with locally Lipschitz coefficients and rough initial data using a semigroup theoretic approach.
-    </li>
-    <li class="list-group-item bg-transparent">
-      <strong>Computational SPDEs:</strong> Developing robust numerical algorithms, specifically focusing on optimal and strong error estimates of Finite Element Methods (FEM) for semilinear SPDEs with both additive and multiplicative noise.
-    </li>
-  </ul>
+**Well-posedness and regularity**  
+I investigate existence, uniqueness and pathwise regularity for semilinear SPDEs with locally Lipschitz coefficients. A central question is how the regularity of the initial data influences the solution over time.
 
-  <h2 class="mt-4" style="font-weight: 600; border-bottom: 1px solid #eee; padding-bottom: 10px;">Publications & Preprints</h2>
-  <p class="text-muted small">Recent submissions and manuscripts currently in preparation.</p>
+**Finite element approximation**  
+I derive strong error estimates for finite element methods and fully discrete schemes. My work examines how nonsmooth initial data and the structure of the noise affect convergence.
 
-  <div class="list-group mt-3">
-    
-    <div class="list-group-item flex-column align-items-start shadow-sm mb-3 border-0 rounded" style="background-color: #fcfcfc;">
-      <div class="d-flex w-100 justify-content-between">
-        <h5 class="mb-1 text-primary" style="font-weight: 600;">Existence, Uniqueness, and Pathwise Regularity for Multidimensional Semilinear SPDEs with Locally Lipschitz Coefficients and Rough Initial Data</h5>
-        <span class="badge badge-pill badge-success align-self-center">Submitted</span>
-      </div>
-      <p class="mb-1 text-secondary">Manuscript submitted for publication on June 25, 2026.</p>
-    </div>
+**Numerical experiments**  
+I use MATLAB and FreeFEM++ to implement numerical schemes, investigate convergence rates and compare computational results with theoretical estimates.
 
-    <div class="list-group-item flex-column align-items-start shadow-sm mb-3 border-0 rounded" style="background-color: #fcfcfc;">
-      <div class="d-flex w-100 justify-content-between">
-        <h5 class="mb-1 text-primary" style="font-weight: 600;">Optimal Error Estimates of a Finite Element Method for Semilinear SPDEs with Additive Noise and Nonsmooth Initial Data</h5>
-        <span class="badge badge-pill badge-success align-self-center">Submitted</span>
-      </div>
-      <p class="mb-1 text-secondary">Manuscript submitted for publication on July 15, 2026.</p>
-    </div>
+## Preprints
 
-    <div class="list-group-item flex-column align-items-start shadow-sm mb-3 border-0 rounded" style="background-color: #fcfcfc;">
-      <div class="d-flex w-100 justify-content-between">
-        <h5 class="mb-1 text-primary" style="font-weight: 600;">Strong Error Estimates of a Finite Element Method for Semilinear SPDEs with Multiplicative Noise and Nonsmooth Initial Data</h5>
-        <span class="badge badge-pill badge-info align-self-center">In Preparation</span>
-      </div>
-      <p class="mb-1 text-secondary">Manuscript currently in preparation.</p>
-    </div>
+### Sharp Error Estimates for a Fully Discrete Finite Element Method for Semilinear SPDEs with Multiplicative Noise and Nonsmooth Initial Data
 
-  </div>
+**Jitendra Nath Naik and Lok Pati Tripathi** · 2026
 
-</div>
+Error analysis for a fully discrete finite element method for semilinear SPDEs driven by multiplicative noise, with particular attention to nonsmooth initial data.
+
+[Abstract and versions](https://arxiv.org/abs/2609.12485) · [PDF](https://arxiv.org/pdf/2609.12485)
+
+---
+
+### Sharp Error Estimates for a Fully Discrete Approximation of Semilinear Stochastic Convection–Diffusion Equations with Additive Noise and Nonsmooth Initial Data
+
+**Jitendra Nath Naik and Lok Pati Tripathi** · 2026
+
+Error estimates for fully discrete approximations of stochastic convection–diffusion equations with additive noise and nonsmooth initial data.
+
+[Abstract and versions](https://arxiv.org/abs/2607.26797) · [PDF](https://arxiv.org/pdf/2607.26797)
+
+---
+
+### Existence, Uniqueness, and Pathwise Regularity for Multidimensional Semilinear SPDEs with Locally Lipschitz Coefficients and Rough Initial Data
+
+**Jitendra Nath Naik and Lok Pati Tripathi** · 2026
+
+Analysis of well-posedness and pathwise regularity for multidimensional semilinear SPDEs with locally Lipschitz coefficients and rough initial data.
+
+[Abstract and versions](https://arxiv.org/abs/2607.13341) · [PDF](https://arxiv.org/pdf/2607.13341)
+
+---
+
+For my academic background, teaching experience and conference presentations, see my [CV (PDF)](https://drive.google.com/file/d/1xREmdllSk-USfcqdg8VtE8IduGJIB7Dy/view).
