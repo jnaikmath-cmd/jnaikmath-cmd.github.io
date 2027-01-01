@@ -31,8 +31,8 @@ ninja.data = [{
             window.location.href = "/teaching/";
           },
         },{id: "nav-cv",
-          title: "cv",
-          description: "A summary of my academic background and research experience.",
+          title: "CV",
+          description: "Academic background, research, teaching and conference presentations.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
