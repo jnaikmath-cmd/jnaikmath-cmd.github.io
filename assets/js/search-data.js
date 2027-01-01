@@ -78,7 +78,7 @@ ninja.data = [{
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%6A%6E%61%69%6B.%6D%61%74%68@%67%6D%61%69%6C.%63%6F%6D", "_blank");
+          window.open("mailto:%6A%69%74%65%6E%64%72%61%32%30%32%33%32%32%30%31@%69%69%74%67%6F%61.%61%63.%69%6E", "_blank");
         },
       },{
         id: 'social-github',
@@ -106,7 +106,7 @@ ninja.data = [{
         title: 'CV',
         section: 'Socials',
         handler: () => {
-          window.open("/assets/pdf/jitendra_cv.pdf", "_blank");
+          window.open("https://drive.google.com/file/d/1xREmdllSk-USfcqdg8VtE8IduGJIB7Dy/view", "_blank");
         },
       },{
       id: 'light-theme',
