@@ -1,40 +1,35 @@
 cv:
   name: Jitendra Nath Naik
-  label: Ph.D. Research Scholar in Mathematics
-  email: "jnaik.math@gmail.com"
+  label: PhD Scholar in Mathematics
+  email: jitendra20232201@iitgoa.ac.in
   location: Goa, India
   image: jitendra.jpg
-  summary: I am a Ph.D. Research Scholar in Mathematics at the Indian Institute of Technology (IIT) Goa, working under the supervision of Dr. Lok Pati Tripathi. My research addresses both the theoretical and computational challenges associated with Stochastic Partial Differential Equations (SPDEs). I possess a strong foundation in advanced mathematics and utilize a technical workflow supported by proficiency in C, C++, Python, MATLAB, FreeFEM++, and LaTeX.
-
-  social_networks:
-    - network: Email
-      username: "jnaik.math@gmail.com"
-    - network: LinkedIn
-      username: "https://www.linkedin.com/in/jitendra-nath-naik"
-    - network: GitHub
-      username: "jnaikmath-cmd"
-    - network: Google Scholar
-      username: "62LWp6cAAAAJ"
+  website: https://jnaikmath-cmd.github.io/
+  summary: >-
+    I am a PhD scholar in Mathematics at the Indian Institute of
+    Technology Goa, supervised by Dr. Lok Pati Tripathi. I study
+    well-posedness and pathwise regularity of semilinear stochastic
+    partial differential equations with rough initial data, and derive
+    strong error estimates for finite element approximations under
+    additive and multiplicative noise.
 
   address:
     city: Goa
-    region: Goa
     countryCode: IN
 
   sections:
     Education:
-      - institution: Indian Institute of Technology, Goa
-        location: India
+      - institution: Indian Institute of Technology Goa
+        location: Goa, India
         area: Mathematics
         studyType: Doctor of Philosophy
         start_date: 2021
         end_date: Present
-        courses: "Stochastic Partial Differential Equations, Finite Element Methods, Advanced Partial Differential Equations"
         highlights:
-          - "Advisor: Dr. Lok Pati Tripathi"
+          - "Supervisor: Dr. Lok Pati Tripathi"
 
       - institution: Utkal University
-        location: Bhubaneswar, India
+        location: Odisha, India
         area: Mathematics
         studyType: Master of Science
         start_date: 2016
@@ -42,58 +37,103 @@ cv:
         score: "7.70/10"
 
       - institution: Utkal University
-        location: Bhubaneswar, India
+        location: Odisha, India
         area: Mathematics
-        studyType: Bachelor of Science
+        studyType: Bachelor of Science (Honours)
         start_date: 2013
         end_date: 2016
         score: "75.25%"
 
-    Experience:
-      - company: Indian Institute of Technology, Goa
-        position: Ph.D. Research Scholar
-        location: Goa, India
-        start_date: 2021
-        end_date: Present
-        summary: Conducting advanced research in multidimensional semilinear SPDEs using a semigroup theoretic approach.
+    Research interests:
+      - bullet: >-
+          Well-posedness and pathwise regularity of semilinear SPDEs
+          with locally Lipschitz coefficients and rough initial data.
+      - bullet: >-
+          Strong error estimates for finite element methods and
+          fully discrete approximations under additive and
+          multiplicative noise.
+      - bullet: >-
+          Numerical experiments and convergence studies using
+          MATLAB and FreeFEM++.
 
-    Awards:
-      - title: CSIR - UGC NET (Mathematics)
-        date: 2020
-        awarder: CSIR/UGC
-        summary: "Achieved All India Rank (AIR) 95"
-      - title: GATE (Mathematics)
-        date: 2020
-        awarder: Ministry of Education
-        summary: "Achieved All India Rank (AIR) 173"
+    Preprints:
+      - bullet: >-
+          **Jitendra Nath Naik and Lok Pati Tripathi (2026).**
+          Sharp Error Estimates for a Fully Discrete Finite Element
+          Method for Semilinear SPDEs with Multiplicative Noise and
+          Nonsmooth Initial Data.
+          [arXiv:2609.12485](https://arxiv.org/abs/2609.12485)
+      - bullet: >-
+          **Jitendra Nath Naik and Lok Pati Tripathi (2026).**
+          Sharp Error Estimates for a Fully Discrete Approximation
+          of Semilinear Stochastic Convection–Diffusion Equations
+          with Additive Noise and Nonsmooth Initial Data.
+          [arXiv:2607.26797](https://arxiv.org/abs/2607.26797)
+      - bullet: >-
+          **Jitendra Nath Naik and Lok Pati Tripathi (2026).**
+          Existence, Uniqueness, and Pathwise Regularity for
+          Multidimensional Semilinear SPDEs with Locally Lipschitz
+          Coefficients and Rough Initial Data.
+          [arXiv:2607.13341](https://arxiv.org/abs/2607.13341)
 
-    Projects:
-      - name: Theoretical SPDEs
-        summary: Investigating the well-posedness and regularity of solutions for multidimensional semilinear SPDEs with locally Lipschitz coefficients and rough initial data.
-        start_date: YYYY
-        end_date: Present
+    Conference presentations:
+      - bullet: >-
+          **ICMAI-MAC 2026 · NIT Goa · 10–11 December 2026.**
+          Sharp Error Estimates for a Fully Discrete Approximation
+          of Stochastic Convection–Diffusion Equations with Additive
+          Noise and Nonsmooth Initial Data.
+      - bullet: >-
+          **AFEMPSC 2026 · IIT Bhubaneswar · 28 November–2 December 2026.**
+          Sharp Error Estimates for a Fully Discrete Approximation
+          of Semilinear SPDEs with Nonsmooth Initial Data.
 
-      - name: Computational SPDEs
-        summary: Developing robust numerical algorithms, focusing on optimal error estimates of Finite Element Methods for semilinear SPDEs with additive noise and nonsmooth initial data.
+    Teaching assistant experience:
+      - bullet: >-
+          **Indian Institute of Technology Goa.**
+          Tutorial support, student guidance and assistance with assessment.
+      - bullet: "**Ordinary Differential Equations (MA103)** — Spring 2024 and Spring 2025."
+      - bullet: "**Differential Equations II (MA302)** — Autumn 2024."
+      - bullet: "**Calculus (MTH101)** — 2022 and 2024."
+      - bullet: "**Stochastic Processes** — 2023."
+      - bullet: "**Complex Analysis (MTH3151)** — 2022."
+      - bullet: "**Measure and Probability** — 2022."
+      - bullet: "**Numerical Analysis** — 2022."
 
-    Skills:
-      - name: Computational
-        keywords: "C, C++, Python, MATLAB, FreeFEM++"
-      - name: Typesetting
-        keywords: "LaTeX, Overleaf"
+    Qualifications and awards:
+      - bullet: "**CSIR–UGC NET, Mathematics (2020)** — All India Rank 95."
+      - bullet: "**GATE, Mathematics (2020)** — All India Rank 173."
+      - bullet: >-
+          **P.G. Meritorious Scholarship (2016)** —
+          Institute of Mathematics and Applications, Government of Odisha.
 
-    Languages:
-      - name: English
-        summary: Fluent
-      - name: Hindi
-        summary: Fluent
-      - name: Odia
-        summary: Native
-        
-    Interests:
-      - name: Research
-        keywords: "Stochastic Partial Differential Equations (SPDEs), Finite Element Method (FEM), Semigroup Theory, Parabolic SPDEs, Infinite-Dimensional Vector Spaces"
+    Workshops and professional development:
+      - bullet: >-
+          **Numerical Algorithms and Computations in Science and Technology**
+          — IIT Ropar, July 2024.
+      - bullet: >-
+          **Financial Mathematics, SPDE Theory and Numerical Trends**
+          — Faculty Development Programme, VIT-AP University,
+          online, June 2024.
+      - bullet: >-
+          **High-End Workshop on Stochastic Modeling Technique**
+          — IIT (ISM) Dhanbad, February 2023.
+      - bullet: >-
+          **Instructional School for Teachers on Partial Differential Equations**
+          — Tezpur University, November 2022.
+      - bullet: >-
+          **Numerical Methods for Partial Differential Equations**
+          — National Centre for Mathematics and IISER Thiruvananthapuram,
+          September 2022.
+      - bullet: >-
+          **High-End Workshop on Computational Finance**
+          — IIT Goa, July 2022.
 
-    References:
-      - name: Dr. Lok Pati Tripathi
-        reference: "Assistant Professor, IIT Goa. Email: lokpati@iitgoa.ac.in"
+    Technical skills:
+      - bullet: "**Numerical computing** — MATLAB and FreeFEM++."
+      - bullet: "**Programming** — C, C++ and Python."
+      - bullet: "**Typesetting** — LaTeX and Overleaf."
+
+    Language proficiency:
+      - bullet: "**English** — Fluent."
+      - bullet: "**Hindi** — Fluent."
+      - bullet: "**Odia** — Native."
