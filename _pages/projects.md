@@ -3,7 +3,7 @@ layout: page
 title: projects
 permalink: /projects/
 description: Research initiatives and academic projects in Stochastic Calculus and SciML.
-nav: true
+nav: false
 nav_order: 3
 display_categories: [research, academic-projects]
 horizontal: false
