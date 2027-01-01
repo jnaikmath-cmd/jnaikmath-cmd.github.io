@@ -9,9 +9,9 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-publications",
-          title: "publications",
-          description: "Research initiatives, pre-prints, and works in progress.",
+  },{id: "nav-research",
+          title: "Research",
+          description: "Stochastic partial differential equations, solution regularity and numerical approximation.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
